@@ -1,1 +1,1 @@
-docker.io/aimodcc/agent2api:latest
+aimodcc/agent2api:latest
